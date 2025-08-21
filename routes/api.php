@@ -12,6 +12,8 @@ Route::get('/user', function (Request $request) {
 Route::post('/register',[Authcontroller::class,'register']);
 Route::post('/login',[Authcontroller::class,'login']);
 
+
+
 Route::middleware('auth:sanctum')->group(function(){
     Route::post('/logout',[Authcontroller::class, 'logout']);
 });
